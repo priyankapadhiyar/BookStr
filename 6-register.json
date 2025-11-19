@@ -1,0 +1,8 @@
+{
+  "source": "api",
+  "response": {
+    "id": 0,
+    "userName": "NewUser",
+    "password": "NewPass123"
+  }
+}

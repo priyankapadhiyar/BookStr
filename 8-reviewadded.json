@@ -1,0 +1,11 @@
+{
+  "source": "local",
+  "path": "c:\\Users\\CHARUSAT\\Desktop\\bookstore\\reviews.json",
+  "review": {
+    "bookId": 5,
+    "reviewer": "AutomatedUser",
+    "rating": 5,
+    "comment": "Great book!",
+    "date": "2025-11-18T11:00:46.446Z"
+  }
+}

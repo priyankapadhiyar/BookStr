@@ -1,0 +1,9 @@
+{
+  "source": "6-register.json",
+  "user": {
+    "id": 0,
+    "userName": "NewUser",
+    "password": "NewPass123"
+  },
+  "token": "TmV3VXNlcjoxNzYzNDYzMzYzOTIx"
+}
